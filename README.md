@@ -2,11 +2,11 @@
 
 Material flows and domestic material consumption (DMC) of **Italy, Portugal and Sweden**, from nation to municipality, calculated with the Urban Metabolism Analyst (UMAn).
 
-**➜ [Read the report as a web page](https://urban-jonathancohen.github.io/UMAN-full-report/)** · [Markdown version](docs/16_full_report.md)
+**➜ [Read the report as a web page](https://makijota.github.io/UMAN-full-report/)** · [Markdown version](docs/16_full_report.md)
 
 | | |
 |---|---|
-| [Method](docs/16_full_report.md#method) | how UMAn turns trade, extraction and production data into product-level consumption |
+| [Method](docs/16_full_report.md#method) | how UMAn turns trade, extraction and production data into product-level consumption, with an [interactive flush, round by round](https://makijota.github.io/UMAN-full-report/flush.html) and AR vs DMC by material group |
 | [Italy](docs/16_full_report.md#italy) | Italy, Bolzano / South Tyrol, rest of Italy |
 | [Portugal](docs/16_full_report.md#portugal) | Portugal, Centro, Região de Coimbra, rest-of territories |
 | [Sweden](docs/16_full_report.md#sweden) | Sweden, Södra Sverige, Västsverige, Västra Götaland, Göteborg, rest-of territories |
